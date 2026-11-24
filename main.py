@@ -11,6 +11,8 @@ import re
 import requests
 from io import BytesIO
 
+import utils.transport
+import utils.session
 ## load all model instances
 cnn_classifier = classify.load_model()
 # rgb_cap_sem_processor, rgb_cap_sem_model = rgb_cap.load_model()

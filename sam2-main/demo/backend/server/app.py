@@ -24,6 +24,8 @@ from inference.multipart import MultipartResponseBuilder
 from inference.predictor import InferenceAPI
 from strawberry.flask.views import GraphQLView
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 app = Flask(__name__)
